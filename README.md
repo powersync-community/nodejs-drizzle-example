@@ -10,7 +10,7 @@ If you want to learn more about the PowerSync integration with Drizzle ORM, see 
 
 - Node.js 22.15.0 + npm
 - PowerSync Service instance
-    - You can [sign-up](https://accounts.journeyapps.com/portal/powersync-signup?s=docs) for a Free plan on PowerSync Cloud or,
+    - You can [sign-up](https://accounts.powersync.com/portal/powersync-signup) for a Free plan on PowerSync Cloud or,
     - [Self-host](https://docs.powersync.com/self-hosting/getting-started) a PowerSync Service instance
 
 ## Setup
